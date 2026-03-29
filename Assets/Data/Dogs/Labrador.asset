@@ -14,8 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DogData
   dogName: Labrador
   breed: Labrador Retriever
-  dogSprite: {fileID: 0}
-  speed: 6.16
+  dogSprite: {fileID: 6835556448925143158, guid: 403f7ce8b0074594e9f3518d6715cb9d, type: 3}
+  speed: 5.94
   followRadius: 3.01
   precision: 0.738
   agility: 6
+  intelligence: 12

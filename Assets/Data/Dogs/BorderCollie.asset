@@ -14,8 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DogData
   dogName: collie
   breed: Border Collie
-  dogSprite: {fileID: 0}
+  dogSprite: {fileID: 6835556448925143158, guid: 403f7ce8b0074594e9f3518d6715cb9d, type: 3}
   speed: 8
   followRadius: 2.51
   precision: 0.956
   agility: 9.08
+  intelligence: 18

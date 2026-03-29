@@ -7,48 +7,46 @@ public class MainMenuUI : MonoBehaviour
 {
     [Header("Selector de Guías")]
     [SerializeField] private TMP_Text guideNameText;
+    [SerializeField] private TMP_Text guideStatsText;  // nuevo
+    [SerializeField] private Image guideImage;      // nuevo
     [SerializeField] private Button prevGuideBtn;
     [SerializeField] private Button nextGuideBtn;
-    public GuideData[] guides;   // Arrastra los 3 .asset desde el Inspector
+    public GuideData[] guides;
 
     [Header("Selector de Perros")]
     [SerializeField] private TMP_Text dogNameText;
+    [SerializeField] private TMP_Text dogStatsText;    // nuevo
+    [SerializeField] private Image dogImage;        // nuevo
     [SerializeField] private Button prevDogBtn;
     [SerializeField] private Button nextDogBtn;
-    public DogData[] dogs;       // Arrastra los 4 .asset desde el Inspector
+    public DogData[] dogs;
 
     [Header("Selector de Pistas")]
     [SerializeField] private TMP_Text trackNameText;
     [SerializeField] private Button prevTrackBtn;
     [SerializeField] private Button nextTrackBtn;
-    public TrackData[] tracks;   // Arrastra los 3 .asset desde el Inspector
+    public TrackData[] tracks;
 
     [Header("Botón Jugar")]
     [SerializeField] private Button playButton;
 
     [Header("Referencia al SelectionData")]
-    public SelectionData selectionData;  // Arrastra el SelectionData.asset
+    public SelectionData selectionData;
 
-    // Índices actuales de selección
     private int guideIndex = 0;
     private int dogIndex = 0;
     private int trackIndex = 0;
 
     private void Start()
     {
-        // Conectar botones a sus métodos
         prevGuideBtn.onClick.AddListener(() => ChangeGuide(-1));
         nextGuideBtn.onClick.AddListener(() => ChangeGuide(+1));
-
         prevDogBtn.onClick.AddListener(() => ChangeDog(-1));
         nextDogBtn.onClick.AddListener(() => ChangeDog(+1));
-
         prevTrackBtn.onClick.AddListener(() => ChangeTrack(-1));
         nextTrackBtn.onClick.AddListener(() => ChangeTrack(+1));
-
         playButton.onClick.AddListener(OnPlayPressed);
 
-        // Mostrar la selección inicial
         UpdateAllDisplays();
     }
 
@@ -56,7 +54,6 @@ public class MainMenuUI : MonoBehaviour
 
     private void ChangeGuide(int direction)
     {
-        // Navegación circular: si llegas al final vuelves al principio
         guideIndex = (guideIndex + direction + guides.Length) % guides.Length;
         UpdateGuideDisplay();
     }
@@ -64,7 +61,17 @@ public class MainMenuUI : MonoBehaviour
     private void UpdateGuideDisplay()
     {
         if (guides.Length == 0) return;
-        guideNameText.text = guides[guideIndex].guideName;
+        var guide = guides[guideIndex];
+
+        guideNameText.text = guide.guideName;
+
+        if (guideStatsText != null)
+            guideStatsText.text = $"Velocidad: {guide.moveSpeed}\n" +
+                                  $"Radio: {guide.influenceRadius}\n" +
+                                  $"Giro: {guide.turnSpeed}";
+
+        if (guideImage != null && guide.guideSprite != null)
+            guideImage.sprite = guide.guideSprite;
     }
 
     // --- Perro ---
@@ -78,7 +85,18 @@ public class MainMenuUI : MonoBehaviour
     private void UpdateDogDisplay()
     {
         if (dogs.Length == 0) return;
-        dogNameText.text = dogs[dogIndex].dogName;
+        var dog = dogs[dogIndex];
+
+        dogNameText.text = dog.dogName;
+
+        if (dogStatsText != null)
+            dogStatsText.text = $"Velocidad: {dog.speed}\n" +
+                                $"Precisión: {dog.precision}\n" +
+                                $"Agilidad: {dog.agility}\n" +
+                                $"Inteligencia: {dog.intelligence}";
+
+        if (dogImage != null && dog.dogSprite != null)
+            dogImage.sprite = dog.dogSprite;
     }
 
     // --- Pista ---
@@ -95,7 +113,7 @@ public class MainMenuUI : MonoBehaviour
         trackNameText.text = $"{tracks[trackIndex].trackName}  |  {tracks[trackIndex].difficulty}";
     }
 
-    // --- Actualizar todo a la vez ---
+    // --- Actualizar todo ---
 
     private void UpdateAllDisplays()
     {
@@ -108,12 +126,9 @@ public class MainMenuUI : MonoBehaviour
 
     private void OnPlayPressed()
     {
-        // Guardar la selección en el ScriptableObject compartido
         selectionData.selectedGuide = guides[guideIndex];
         selectionData.selectedDog = dogs[dogIndex];
         selectionData.selectedTrack = tracks[trackIndex];
-
-        // Cargar la escena de la pista seleccionada
         SceneLoader.Instance.LoadSelectedTrack();
     }
 }

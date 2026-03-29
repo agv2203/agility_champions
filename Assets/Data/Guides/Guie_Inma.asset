@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Guie_Inma
   m_EditorClassIdentifier: Assembly-CSharp::GuideData
   guideName: Inma
-  guideSprite: {fileID: 0}
+  guideSprite: {fileID: 6835556448925143158, guid: 403f7ce8b0074594e9f3518d6715cb9d, type: 3}
   moveSpeed: 6.16
   influenceRadius: 3.04
   turnSpeed: 10

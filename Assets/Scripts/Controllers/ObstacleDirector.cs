@@ -1,23 +1,38 @@
 // Ruta: Assets/Scripts/Controllers/ObstacleDirector.cs
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class ObstacleDirector : MonoBehaviour
 {
     [SerializeField] private DogController dog;
+    private PlayerControls controls;
 
-    [Header("Tecla de envío")]
-    public KeyCode sendDogKey = KeyCode.Space; // cambia en el Inspector si quieres otra tecla
+    private void Awake()
+    {
+        controls = new PlayerControls();
+    }
 
-    private void Update()
+    // ObstacleDirector.cs — OnEnable/OnDisable
+    private void OnEnable()
+    {
+        controls.SendDog.Enable();
+        controls.SendDog.Button.performed += OnSendDog;
+    }
+
+    private void OnDisable()
+    {
+        controls.SendDog.Button.performed -= OnSendDog;
+        controls.SendDog.Disable();
+    }
+
+    private void OnSendDog(InputAction.CallbackContext ctx)
     {
         if (!GameManager.Instance.isGameRunning) return;
         if (GameManager.Instance.isPaused) return;
-
-        if (Input.GetKeyDown(sendDogKey))
-            DirectDogToNextObstacle();
+        DirectDogToNearestObstacle();
     }
 
-    private void DirectDogToNextObstacle()
+    private void DirectDogToNearestObstacle()
     {
         BaseObstacle[] allObstacles = FindObjectsByType<BaseObstacle>(FindObjectsSortMode.None);
         BaseObstacle nearestObstacle = null;
@@ -38,15 +53,5 @@ public class ObstacleDirector : MonoBehaviour
             Debug.Log($"Enviando perro al obstáculo más cercano: {nearestObstacle.obstacleNumber}");
             dog.MoveToObstacle(nearestObstacle.transform.position);
         }
-    }
-
-    private int GetNextObstacleNumber()
-    {
-        BaseObstacle[] all = FindObjectsByType<BaseObstacle>(FindObjectsSortMode.None);
-        int min = int.MaxValue;
-        foreach (var obs in all)
-            if (!obs.isCompleted && obs.obstacleNumber < min)
-                min = obs.obstacleNumber;
-        return min == int.MaxValue ? -1 : min;
     }
 }

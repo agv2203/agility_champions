@@ -14,4 +14,5 @@ public class DogData : ScriptableObject
     [Range(1f, 5f)] public float followRadius = 2.5f;  // Radio de seguimiento al guía
     [Range(0f, 1f)] public float precision = 0.8f;     // Precisión en obstáculos (0-1)
     [Range(1f, 10f)] public float agility = 6f;         // Rapidez de giro
+    [Range(1, 20)] public int intelligence = 10;      // 1=muy torpe, 20=muy listo
 }

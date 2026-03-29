@@ -82,4 +82,16 @@ public class DogController : MonoBehaviour
         rb.linearVelocity = Vector2.zero;
         SetExecuting(false);
     }
+
+    // Devuelve true si el perro comete un error en este momento
+    public bool MakesError()
+    {
+        // Cuanto menor es la inteligencia, más probabilidad de error
+        // intelligence 20 → 5% de error
+        // intelligence 10 → 50% de error  
+        // intelligence 1  → 95% de error
+        float errorChance = 1f - (dogData.intelligence / 20f);
+        float random = UnityEngine.Random.Range(0f, 1f);
+        return random < errorChance;
+    }
 }
