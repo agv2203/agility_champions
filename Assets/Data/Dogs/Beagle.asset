@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DogData
   dogName: Beagle
   breed: Beagle
-  dogSprite: {fileID: 7846353894188372215, guid: 65ad72e71b690e4479d57443f38c72cc, type: 3}
+  dogSprite: {fileID: 0}
   speed: 5
   followRadius: 3.49
   precision: 0.658

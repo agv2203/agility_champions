@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DogData
   dogName: Jack Russell
   breed: Jack Russell Terrier
-  dogSprite: {fileID: -2132956935838155565, guid: b252b668ad125534d9fac4c21ddeb0b8, type: 3}
+  dogSprite: {fileID: 0}
   speed: 9
   followRadius: 2
   precision: 0.8
