@@ -9,6 +9,7 @@ public class GuideController : MonoBehaviour
     private GuideData guideData;
     private Rigidbody2D rb;
     private SpriteRenderer sr;
+    private Animator animator;
     private Vector2 moveInput;
     private PlayerControls controls;
 
@@ -16,16 +17,16 @@ public class GuideController : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         sr = GetComponent<SpriteRenderer>();
+        animator = GetComponent<Animator>();
         rb.gravityScale = 0f;
         rb.freezeRotation = true;
         rb.collisionDetectionMode = CollisionDetectionMode2D.Continuous;
-
-        // Inicializar el nuevo Input System
         controls = new PlayerControls();
     }
 
     private void OnEnable()
     {
+        if (controls == null) controls = new PlayerControls();
         controls.Player.Enable();
         controls.Player.Move.performed += OnMove;
         controls.Player.Move.canceled += OnMoveCanceled;
@@ -51,8 +52,6 @@ public class GuideController : MonoBehaviour
     public void Initialize(GuideData data)
     {
         guideData = data;
-        if (data.guideSprite != null)
-            sr.sprite = data.guideSprite;
     }
 
     private void Update()
@@ -60,9 +59,25 @@ public class GuideController : MonoBehaviour
         if (!GameManager.Instance.isGameRunning) return;
         if (GameManager.Instance.isPaused) return;
 
-        // Voltear sprite según dirección horizontal
-        if (moveInput.x > 0) sr.flipX = false;
-        if (moveInput.x < 0) sr.flipX = true;
+        // Actualizar parámetros del Animator
+        if (animator != null)
+        {
+            animator.SetFloat("MoveX", moveInput.x);
+            animator.SetFloat("MoveY", moveInput.y);
+        }
+
+        animator.SetFloat("Speed", moveInput.magnitude);
+
+        // Determinar dirección dominante para el Animator
+        Vector2 animInput = moveInput;
+        if (Mathf.Abs(moveInput.x) > Mathf.Abs(moveInput.y))
+            animInput = new Vector2(moveInput.x, 0); // prioriza horizontal
+        else
+            animInput = new Vector2(0, moveInput.y); // prioriza vertical
+
+        animator.SetFloat("MoveX", animInput.x);
+        animator.SetFloat("MoveY", animInput.y);
+        animator.SetFloat("Speed", moveInput.magnitude);
     }
 
     private void FixedUpdate()

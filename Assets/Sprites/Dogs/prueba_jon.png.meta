@@ -1,0 +1,871 @@
+fileFormatVersion: 2
+guid: df47a10e749dfd8489456dd95a216a57
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7589640122694135941
+    second: prueba_jon_0
+  - first:
+      213: 4794402274897673686
+    second: prueba_jon_1
+  - first:
+      213: -7669933459897243278
+    second: prueba_jon_2
+  - first:
+      213: -759455062021950495
+    second: prueba_jon_3
+  - first:
+      213: -5696098065986449611
+    second: prueba_jon_4
+  - first:
+      213: 872390717800748438
+    second: prueba_jon_5
+  - first:
+      213: -6155513197317629632
+    second: prueba_jon_6
+  - first:
+      213: -6143950348223550033
+    second: prueba_jon_7
+  - first:
+      213: 349946165508098097
+    second: prueba_jon_8
+  - first:
+      213: -174551388145730927
+    second: prueba_jon_9
+  - first:
+      213: 4143190594082284242
+    second: prueba_jon_10
+  - first:
+      213: -4418275403495999339
+    second: prueba_jon_11
+  - first:
+      213: 5724923292797217491
+    second: prueba_jon_12
+  - first:
+      213: 5910957255159506287
+    second: prueba_jon_13
+  - first:
+      213: 5671417253428653927
+    second: prueba_jon_14
+  - first:
+      213: -1459736497424874366
+    second: prueba_jon_15
+  - first:
+      213: 6473703639856059046
+    second: prueba_jon_16
+  - first:
+      213: -5853331395687762081
+    second: prueba_jon_17
+  - first:
+      213: 6299228194801925596
+    second: prueba_jon_18
+  - first:
+      213: -1655705356675246328
+    second: prueba_jon_19
+  - first:
+      213: -8681661142312034315
+    second: prueba_jon_20
+  - first:
+      213: 8202105526956962515
+    second: prueba_jon_21
+  - first:
+      213: 7999539649916194435
+    second: prueba_jon_22
+  - first:
+      213: 8406908225516261665
+    second: prueba_jon_23
+  - first:
+      213: 8556893281040837543
+    second: prueba_jon_24
+  - first:
+      213: 5452485433572313145
+    second: prueba_jon_25
+  - first:
+      213: -185037333546234690
+    second: prueba_jon_26
+  - first:
+      213: 5122887440602035270
+    second: prueba_jon_27
+  - first:
+      213: -7489656703414168275
+    second: prueba_jon_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: prueba_jon_0
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 810
+        width: 118
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7f83c1258e2ca690800000000000000
+      internalID: -7589640122694135941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_jon_1
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 810
+        width: 120
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ddb9999773298240800000000000000
+      internalID: 4794402274897673686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_jon_2
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 810
+        width: 120
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27921ffb72cee8590800000000000000
+      internalID: -7669933459897243278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_jon_3
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 809
+        width: 122
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e33f4515afd575f0800000000000000
+      internalID: -759455062021950495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_jon_4
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 804
+        width: 183
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53f861bfcf463f0b0800000000000000
+      internalID: -5696098065986449611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_jon_5
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 805
+        width: 192
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6959cd75cba5b1c00800000000000000
+      internalID: 872390717800748438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_jon_6
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 806
+        width: 177
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04957af3c59339aa0800000000000000
+      internalID: -6155513197317629632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_jon_7
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 728
+        width: 122
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fad6f78d5bd4cbaa0800000000000000
+      internalID: -6143950348223550033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_jon_8
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 562
+        width: 256
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 138ce95fe224bd400800000000000000
+      internalID: 349946165508098097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_jon_9
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 558
+        width: 279
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19ab582ff6ed39df0800000000000000
+      internalID: -174551388145730927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_jon_10
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 561
+        width: 223
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d2a30dc4e19f7930800000000000000
+      internalID: 4143190594082284242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_jon_11
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 562
+        width: 213
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59876c6fde12fa2c0800000000000000
+      internalID: -4418275403495999339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_jon_12
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 562
+        width: 206
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3daa9812763037f40800000000000000
+      internalID: 5724923292797217491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_jon_13
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 490
+        width: 89
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f65ec445e40f70250800000000000000
+      internalID: 5910957255159506287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_jon_14
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 319
+        width: 119
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76fe2ab81fbe4be40800000000000000
+      internalID: 5671417253428653927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_jon_15
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 320
+        width: 121
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 284415db369fdbbe0800000000000000
+      internalID: -1459736497424874366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_jon_16
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 320
+        width: 116
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a216ca492737d950800000000000000
+      internalID: 6473703639856059046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_jon_17
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 319
+        width: 121
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f57b36f9b1ac4cea0800000000000000
+      internalID: -5853331395687762081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_jon_18
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 320
+        width: 210
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd3b4e1baa5b6750800000000000000
+      internalID: 6299228194801925596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_jon_19
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 322
+        width: 206
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80719aa10c0c509e0800000000000000
+      internalID: -1655705356675246328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_jon_20
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 323
+        width: 204
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ffdd20403b848780800000000000000
+      internalID: -8681661142312034315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_jon_21
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 98
+        width: 159
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d2b988258bb3d170800000000000000
+      internalID: 8202105526956962515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_jon_22
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 98
+        width: 179
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38e48ef9de2140f60800000000000000
+      internalID: 7999539649916194435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_jon_23
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 99
+        width: 165
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 121d4394d765ba470800000000000000
+      internalID: 8406908225516261665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_jon_24
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 98
+        width: 154
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7abad5d4a1130c670800000000000000
+      internalID: 8556893281040837543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_jon_25
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 98
+        width: 155
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 938c1130d9e1bab40800000000000000
+      internalID: 5452485433572313145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_jon_26
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 99
+        width: 165
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebc8ac7868d9e6df0800000000000000
+      internalID: -185037333546234690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_jon_27
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 99
+        width: 178
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 644f4692cf6281740800000000000000
+      internalID: 5122887440602035270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_jon_28
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 101
+        width: 159
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d25106ff8e46f0890800000000000000
+      internalID: -7489656703414168275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      prueba_jon_0: -7589640122694135941
+      prueba_jon_1: 4794402274897673686
+      prueba_jon_10: 4143190594082284242
+      prueba_jon_11: -4418275403495999339
+      prueba_jon_12: 5724923292797217491
+      prueba_jon_13: 5910957255159506287
+      prueba_jon_14: 5671417253428653927
+      prueba_jon_15: -1459736497424874366
+      prueba_jon_16: 6473703639856059046
+      prueba_jon_17: -5853331395687762081
+      prueba_jon_18: 6299228194801925596
+      prueba_jon_19: -1655705356675246328
+      prueba_jon_2: -7669933459897243278
+      prueba_jon_20: -8681661142312034315
+      prueba_jon_21: 8202105526956962515
+      prueba_jon_22: 7999539649916194435
+      prueba_jon_23: 8406908225516261665
+      prueba_jon_24: 8556893281040837543
+      prueba_jon_25: 5452485433572313145
+      prueba_jon_26: -185037333546234690
+      prueba_jon_27: 5122887440602035270
+      prueba_jon_28: -7489656703414168275
+      prueba_jon_3: -759455062021950495
+      prueba_jon_4: -5696098065986449611
+      prueba_jon_5: 872390717800748438
+      prueba_jon_6: -6155513197317629632
+      prueba_jon_7: -6143950348223550033
+      prueba_jon_8: 349946165508098097
+      prueba_jon_9: -174551388145730927
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

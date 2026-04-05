@@ -6,7 +6,7 @@ public class ObstacleDirector : MonoBehaviour
 {
     [SerializeField] private DogController dog;
     private PlayerControls controls;
-
+    
     private void Awake()
     {
         controls = new PlayerControls();
@@ -15,6 +15,7 @@ public class ObstacleDirector : MonoBehaviour
     // ObstacleDirector.cs — OnEnable/OnDisable
     private void OnEnable()
     {
+        if (controls == null) controls = new PlayerControls();
         controls.SendDog.Enable();
         controls.SendDog.Button.performed += OnSendDog;
     }
@@ -53,5 +54,10 @@ public class ObstacleDirector : MonoBehaviour
             Debug.Log($"Enviando perro al obstáculo más cercano: {nearestObstacle.obstacleNumber}");
             dog.MoveToObstacle(nearestObstacle.transform.position);
         }
+    }
+
+    public void SetDog(DogController newDog)
+    {
+        dog = newDog;
     }
 }

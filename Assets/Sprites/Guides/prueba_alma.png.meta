@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: b520c9230d20d5847ba16bd9a00525ff
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7963791426166755864
+    second: prueba_alma_0
+  - first:
+      213: 2234907979127545082
+    second: prueba_alma_1
+  - first:
+      213: 3689425581451112743
+    second: prueba_alma_2
+  - first:
+      213: 4244178921382744690
+    second: prueba_alma_3
+  - first:
+      213: 5207814216628202303
+    second: prueba_alma_4
+  - first:
+      213: 6974502456851484795
+    second: prueba_alma_5
+  - first:
+      213: -5853096008915220829
+    second: prueba_alma_6
+  - first:
+      213: -7869680896904311115
+    second: prueba_alma_7
+  - first:
+      213: 4472706622685619415
+    second: prueba_alma_8
+  - first:
+      213: 6693188529559551429
+    second: prueba_alma_9
+  - first:
+      213: -3795112103574237496
+    second: prueba_alma_10
+  - first:
+      213: 1394818756253183884
+    second: prueba_alma_11
+  - first:
+      213: 6168519334669975988
+    second: prueba_alma_12
+  - first:
+      213: 3362704894012370624
+    second: prueba_alma_13
+  - first:
+      213: -4190886470742347891
+    second: prueba_alma_14
+  - first:
+      213: -5250676987873684142
+    second: prueba_alma_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 200
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: prueba_alma_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1129
+        width: 237
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ed670254edea7190800000000000000
+      internalID: -7963791426166755864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_alma_1
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 1135
+        width: 243
+        height: 306
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afc559947fcf30f10800000000000000
+      internalID: 2234907979127545082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_alma_2
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 1133
+        width: 251
+        height: 345
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 721f1a7d409733330800000000000000
+      internalID: 3689425581451112743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_alma_3
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 1133
+        width: 267
+        height: 308
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 272183c0e3a56ea30800000000000000
+      internalID: 4244178921382744690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_alma_4
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 776
+        width: 146
+        height: 281
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b6a56107fd54840800000000000000
+      internalID: 5207814216628202303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_alma_5
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 779
+        width: 246
+        height: 278
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b70d8b138096ac060800000000000000
+      internalID: 6974502456851484795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_alma_6
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 780
+        width: 163
+        height: 277
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a60a50e030a5cea0800000000000000
+      internalID: -5853096008915220829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_alma_7
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 775
+        width: 170
+        height: 282
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5be475c6be649c290800000000000000
+      internalID: -7869680896904311115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_alma_8
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 397
+        width: 235
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d4a6b5d9fe321e30800000000000000
+      internalID: 4472706622685619415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_alma_9
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 397
+        width: 238
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cdbd1f618bf2ec50800000000000000
+      internalID: 6693188529559551429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_alma_10
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 397
+        width: 208
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ce0caf26ad055bc0800000000000000
+      internalID: -3795112103574237496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_alma_11
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 393
+        width: 269
+        height: 304
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8fe58cc4446b5310800000000000000
+      internalID: 1394818756253183884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_alma_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 11
+        width: 215
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b1022517abfa9550800000000000000
+      internalID: 6168519334669975988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_alma_13
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 11
+        width: 227
+        height: 331
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce2314e84abaae20800000000000000
+      internalID: 3362704894012370624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_alma_14
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 33
+        width: 245
+        height: 311
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8f696985faf6d5c0800000000000000
+      internalID: -4190886470742347891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: prueba_alma_15
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 8
+        width: 302
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 255987b4919d127b0800000000000000
+      internalID: -5250676987873684142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      prueba_alma_0: -7963791426166755864
+      prueba_alma_1: 2234907979127545082
+      prueba_alma_10: -3795112103574237496
+      prueba_alma_11: 1394818756253183884
+      prueba_alma_12: 6168519334669975988
+      prueba_alma_13: 3362704894012370624
+      prueba_alma_14: -4190886470742347891
+      prueba_alma_15: -5250676987873684142
+      prueba_alma_2: 3689425581451112743
+      prueba_alma_3: 4244178921382744690
+      prueba_alma_4: 5207814216628202303
+      prueba_alma_5: 6974502456851484795
+      prueba_alma_6: -5853096008915220829
+      prueba_alma_7: -7869680896904311115
+      prueba_alma_8: 4472706622685619415
+      prueba_alma_9: 6693188529559551429
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

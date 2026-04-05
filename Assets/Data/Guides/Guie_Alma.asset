@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GuideData
   guideName: Alma
   guideSprite: {fileID: 3748425351803905432, guid: 04f13e4bf1fcdaa49be39ba99c86de50, type: 3}
+  guidePrefab: {fileID: 8572835556610484293, guid: cb96684c5f11ae0428a3583267276906, type: 3}
   moveSpeed: 5.04
   influenceRadius: 3.53
   turnSpeed: 6.61

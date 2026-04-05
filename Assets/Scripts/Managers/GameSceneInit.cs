@@ -4,41 +4,59 @@ using UnityEngine;
 public class GameSceneInit : MonoBehaviour
 {
     [Header("Referencias de la escena")]
-    [SerializeField] private GuideController guideController;
     [SerializeField] private DogController dogController;
     [SerializeField] private CameraController cameraController;
 
     [Header("SelectionData")]
-    public SelectionData selectionData; // Arrastra el SelectionData.asset
+    public SelectionData selectionData;
 
     private void Start()
     {
-        // Verificar que hay selección válida
         if (selectionData.selectedGuide == null ||
             selectionData.selectedDog == null ||
             selectionData.selectedTrack == null)
         {
-            Debug.LogWarning("No hay selección válida. Cargando datos por defecto.");
+            Debug.LogWarning("No hay selección válida.");
             return;
         }
 
-        // Inicializar guía con sus datos
-        guideController.Initialize(selectionData.selectedGuide);
+        // Instanciar el prefab del guía seleccionado
+        GameObject guideGO = Instantiate(
+            selectionData.selectedGuide.guidePrefab,
+            new Vector3(-6, -10, 0),
+            Quaternion.identity
+        );
 
-        // Inicializar perro con sus datos y referencia al guía
-        dogController.Initialize(selectionData.selectedDog, guideController);
+        GuideController guide = guideGO.GetComponent<GuideController>();
+        guide.Initialize(selectionData.selectedGuide);
 
-        // Apuntar la cámara al guía
-        cameraController.SetTarget(guideController.transform);
+        // Instanciar el prefab del perro seleccionado
+        GameObject dogGO = Instantiate(
+            selectionData.selectedDog.dogPrefab,
+            new Vector3(-5, -10, 0),
+            Quaternion.identity
+        );
 
-        // Inicializar el circuito con el número de obstáculos de la pista
+        DogController dog = dogGO.GetComponent<DogController>();
+
+        Debug.Log($"cameraController: {cameraController}");
+        Debug.Log($"guideGO: {guideGO}");
+        Debug.Log($"guide: {guide}");
+
+        dog.Initialize(selectionData.selectedDog, guide);
+
+        // Conectar el perro al ObstacleDirector
+        ObstacleDirector obstacleDirector = FindObjectsByType<ObstacleDirector>(FindObjectsSortMode.None)[0];
+        if (obstacleDirector != null)
+            obstacleDirector.SetDog(dog);
+
+
+        // Apuntar cámara al guía instanciado
+        cameraController.SetTarget(guideGO.transform);
+
         CircuitManager.Instance.StartCircuit(selectionData.selectedTrack.obstacleCount);
-
-        // Inicializar el cronómetro
         ScoreManager.Instance.ResetData();
         ScoreManager.Instance.StartTimer();
-
-        // Activar el juego
         GameManager.Instance.StartGame();
 
         Debug.Log($"Partida iniciada — Guía: {selectionData.selectedGuide.guideName} " +

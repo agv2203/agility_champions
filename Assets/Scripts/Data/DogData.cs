@@ -4,6 +4,9 @@ using UnityEngine;
 [CreateAssetMenu(fileName = "NewDog", menuName = "AgilityChampions/Dog Data")]
 public class DogData : ScriptableObject
 {
+    [Header("Prefab")]
+    public GameObject dogPrefab;
+
     [Header("Info")]
     public string dogName;
     public string breed;          // Raza (Border Collie, Labrador, etc.)
