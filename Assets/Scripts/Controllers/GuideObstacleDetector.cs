@@ -1,16 +1,13 @@
 // Ruta: Assets/Scripts/Controllers/GuideObstacleDetector.cs
 using UnityEngine;
 
-// Añade este script al GameObject Guide
 public class GuideObstacleDetector : MonoBehaviour
 {
-    private void OnTriggerEnter2D(Collider2D other)
+    private void OnCollisionEnter2D(Collision2D collision)
     {
-        // Ignorar triggers de EntryTrigger y Labels
-        if (other.GetComponent<EntryTrigger>() != null) return;
-        if (other.GetComponent<BaseObstacle>() == null) return;
+        if (collision.gameObject.GetComponent<BaseObstacle>() == null) return;
 
-        Debug.Log("Guía tocó un obstáculo — ELIMINADO.");
+        Debug.Log("Guía chocó con un obstáculo — ELIMINADO.");
         ScoreManager.Instance.EliminateForWrongOrder();
         AudioManager.Instance?.PlayFault();
     }
