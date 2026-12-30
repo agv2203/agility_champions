@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1b6ad1bcb66333143baaecccd7590919, type: 3}
   m_Name: BorderCollie
   m_EditorClassIdentifier: Assembly-CSharp::DogData
+  dogPrefab: {fileID: 227163579708296085, guid: 1101b961dcccd184788cc7166c87b345, type: 3}
   dogName: collie
   breed: Border Collie
   dogSprite: {fileID: 0}

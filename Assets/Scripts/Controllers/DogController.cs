@@ -84,14 +84,25 @@ public class DogController : MonoBehaviour
     }
 
     // Devuelve true si el perro comete un error en este momento
-    public bool MakesError()
+    // difficultyMultiplier: 0.2 = muy fácil (poco error), 1.0 = medio, 1.5 = muy difícil (mucho error)
+    public bool MakesError(float difficultyMultiplier = 1f)
     {
         // Cuanto menor es la inteligencia, más probabilidad de error
-        // intelligence 20 → 5% de error
-        // intelligence 10 → 50% de error  
-        // intelligence 1  → 95% de error
-        float errorChance = 1f - (dogData.intelligence / 20f);
+        // intelligence 20 → 5% de error base
+        // intelligence 10 → 50% de error base
+        // intelligence 1  → 95% de error base
+
+        float baseErrorChance = 1f - ((float)dogData.intelligence / 20f);
+
+        // Ajustar por dificultad del obstáculo
+        // Si difficultyMultiplier < 1, reduce el error (más fácil)
+        // Si difficultyMultiplier > 1, aumenta el error (más difícil)
+        float adjustedErrorChance = baseErrorChance * difficultyMultiplier;
+
+        // Asegurar que se mantenga en rango [0, 1]
+        adjustedErrorChance = Mathf.Clamp01(adjustedErrorChance);
+
         float random = UnityEngine.Random.Range(0f, 1f);
-        return random < errorChance;
+        return random < adjustedErrorChance;
     }
 }

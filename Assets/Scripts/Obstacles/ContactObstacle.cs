@@ -8,6 +8,10 @@ public class ContactObstacle : BaseObstacle
     public Collider2D entryContactZone;  // Zona amarilla de entrada
     public Collider2D exitContactZone;   // Zona amarilla de salida
 
+    [Header("Dificultad del contacto")]
+    [Tooltip("1.0 = medio-alto. Las pasarelas y balancines suelen ser complejos.")]
+    public float contactDifficultyMultiplier = 1.15f;
+
     private bool entryContactMade = false;
     private bool exitContactMade = false;
     private DogController currentDog;
@@ -41,4 +45,9 @@ public class ContactObstacle : BaseObstacle
 
     protected override bool ValidateExecution() =>
         entryContactMade && exitContactMade;
+
+    /// <summary>
+    /// Retorna el multiplicador de dificultad específico para este contacto.
+    /// </summary>
+    protected override float GetObstacleDifficultyMultiplier() => contactDifficultyMultiplier;
 }

@@ -8,6 +8,10 @@ public class WeavePolesObstacle : BaseObstacle
     public List<Transform> poles;       // Arrastra los postes en orden en el Inspector
     public int requiredPoles = 6;       // Mínimo de postes a cruzar
 
+    [Header("Dificultad del slalom")]
+    [Tooltip("1.5 = difícil. El slalom es el obstáculo con mayor probabilidad de error.")]
+    public float weaveDifficultyMultiplier = 1.5f;
+
     private int polesCompleted = 0;
     private bool firstPoleCorrect = false;
 
@@ -45,10 +49,14 @@ public class WeavePolesObstacle : BaseObstacle
             ScoreManager.Instance.AddFault(5);
             AudioManager.Instance.PlayFault();
             Debug.Log($"Slalom incompleto: {polesCompleted}/{requiredPoles} postes. +5 faltas.");
-            CompleteObstacle(); // Contamos como completado aunque con falta
         }
     }
 
     protected override bool ValidateExecution() =>
         polesCompleted >= requiredPoles;
+
+    /// <summary>
+    /// Retorna el multiplicador de dificultad específico para este slalom.
+    /// </summary>
+    protected override float GetObstacleDifficultyMultiplier() => weaveDifficultyMultiplier;
 }

@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GuideData
   guideName: Alberto
   guideSprite: {fileID: 0}
+  guidePrefab: {fileID: 8572835556610484293, guid: cb96684c5f11ae0428a3583267276906, type: 3}
   moveSpeed: 4.04
   influenceRadius: 4.16
   turnSpeed: 7.08

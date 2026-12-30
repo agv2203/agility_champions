@@ -38,8 +38,10 @@ public class CircuitManager : MonoBehaviour
             if (currentObstacleIndex > TotalObstacles)
             {
                 Debug.Log("¡Circuito completado!");
-                ScoreManager.Instance.FinishRun();
-                SceneLoader.Instance.LoadResults();
+                if (ScoreManager.Instance != null)
+                    ScoreManager.Instance.FinishRun();
+                if (SceneLoader.Instance != null)
+                    SceneLoader.Instance.LoadResults();
             }
         }
     }

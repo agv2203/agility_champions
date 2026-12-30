@@ -1,0 +1,23 @@
+// Ruta: Assets/Arte/Menu/MenuStyles.axml (style definitions for UI elements)
+// Este archivo define los estilos visuales consistentes para el menú principal
+
+// Paleta de colores del juego
+// Teal panel: (0.291, 0.545, 0.556) -> RGB: 74, 139, 142
+// Dark green panels: (0.258, 0.305, 0.204) -> RGB: 66, 78, 52
+// Button dark blue: (0.149, 0.317, 0.494) -> RGB: 38, 81, 126
+// Button transitions
+// Normal: dark blue (38, 81, 126)
+// Highlighted: blanco grisáceo (240, 240, 240)
+// Pressed: azul más oscuro (20, 60, 100)
+// Disabled: gris 50% alpha (100, 100, 100, 128)
+
+// Tipografía
+// Font: TextMeshPro Default
+// Sizes: Guide/Dog names 76, Stats 40, Track name 100
+// Colors: White (255, 255, 255) with grayish fallback (230, 230, 230)
+
+// Márgenes y padding recomendados para 1980x1080 referencia
+// Guide section: top margin 50, bottom margin between elements 30
+// Dog section: similar layout, spaced horizontally from guide
+// Track section: centered at bottom, margin from edges 80
+// Buttons: min width 200, height 60, margin between 20

@@ -7,6 +7,10 @@ public class PauseTableObstacle : BaseObstacle
     [Header("Tiempo de espera")]
     public float waitTime = 5f;
 
+    [Header("Dificultad de la mesa")]
+    [Tooltip("1.0 = medio. La mesa de espera es un punto de control intermedio.")]
+    public float pauseTableDifficultyMultiplier = 1.0f;
+
     protected override void OnDogEnter(DogController dog)
     {
         if (isCompleted) return;
@@ -39,4 +43,9 @@ public class PauseTableObstacle : BaseObstacle
     }
 
     protected override bool ValidateExecution() => true;
+
+    /// <summary>
+    /// Retorna el multiplicador de dificultad específico para esta mesa.
+    /// </summary>
+    protected override float GetObstacleDifficultyMultiplier() => pauseTableDifficultyMultiplier;
 }

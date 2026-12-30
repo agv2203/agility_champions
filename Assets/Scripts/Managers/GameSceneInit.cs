@@ -21,6 +21,12 @@ public class GameSceneInit : MonoBehaviour
         }
 
         // Instanciar el prefab del guía seleccionado
+        if (selectionData.selectedGuide.guidePrefab == null)
+        {
+            Debug.LogError($"Error: El guía {selectionData.selectedGuide.guideName} no tiene un prefab asignado.");
+            return;
+        }
+
         GameObject guideGO = Instantiate(
             selectionData.selectedGuide.guidePrefab,
             new Vector3(-6, -10, 0),
@@ -32,6 +38,12 @@ public class GameSceneInit : MonoBehaviour
         guide.Initialize(selectionData.selectedGuide);
 
         // Instanciar el prefab del perro seleccionado
+        if (selectionData.selectedDog.dogPrefab == null)
+        {
+            Debug.LogError($"Error: El perro {selectionData.selectedDog.dogName} no tiene un prefab asignado.");
+            return;
+        }
+
         GameObject dogGO = Instantiate(
             selectionData.selectedDog.dogPrefab,
             new Vector3(-5, -10, 0),
@@ -43,9 +55,11 @@ public class GameSceneInit : MonoBehaviour
         dog.Initialize(selectionData.selectedDog, guide);
 
         // Conectar el perro al ObstacleDirector
-        ObstacleDirector obstacleDirector = FindObjectsByType<ObstacleDirector>(FindObjectsSortMode.None)[0];
-        if (obstacleDirector != null)
-            obstacleDirector.SetDog(dog);
+        ObstacleDirector[] obstacleDirectors = FindObjectsByType<ObstacleDirector>(FindObjectsSortMode.None);
+        if (obstacleDirectors.Length > 0)
+            obstacleDirectors[0].SetDog(dog);
+        else
+            Debug.LogWarning("No se encontró ObstacleDirector en la escena. El perro no estará conectado al director de circuitos.");
 
         // Apuntar cámara al guía instanciado
         cameraController.SetTarget(guideGO.transform);

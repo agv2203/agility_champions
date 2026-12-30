@@ -1,9 +1,5 @@
 using System;
 using UnityEngine;
-
-// Ruta: Assets / Scripts / Managers / ScoreManager.cs
-using UnityEngine;
-using System;
 using System.Collections;
 
 public class ScoreManager : MonoBehaviour
@@ -136,6 +132,7 @@ public class ScoreManager : MonoBehaviour
         if (isEliminated) return; // evitar eliminar dos veces
 
         isEliminated = true;
+        timerActive = false; // Detener el temporizador al eliminar
         Debug.Log($"ELIMINADO — {reason}");
         OnEliminated?.Invoke();
         // El perro puede seguir — NO llamamos FinishRun() aquí

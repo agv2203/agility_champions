@@ -1,77 +1,99 @@
-// Ruta: Assets/Scripts/Obstacles/BaseObstacle.cs
 using UnityEngine;
 
 public abstract class BaseObstacle : MonoBehaviour
-{
-    [Header("Config del obstáculo")]
-    public int obstacleNumber;
-    public bool isCompleted = false;
-
-    [Header("Sentido de entrada")]
-    public bool checkEntryDirection = true;
-    private bool validEntryMade = false;
-
-    protected abstract void OnDogEnter(DogController dog);
-    protected abstract bool ValidateExecution();
-
-    public void OnValidEntryDetected()
     {
-        validEntryMade = true;
-    }
+        [Header("Config del obstáculo")]
+        public int obstacleNumber;
+        public bool isCompleted = false;
 
-    private void OnTriggerEnter2D(Collider2D other)
-    {
-        if (isCompleted) return;
+        [Header("Dificultad del obstáculo")]
+        [Tooltip("1.0 = dificultad media. Valores < 1 hacen el obstáculo más fácil, > 1 más difícil.")]
+        public float obstacleDifficultyMultiplier = 1f;
 
-        var dog = other.GetComponent<DogController>();
-        if (dog == null) return;
+        [Header("Sentido de entrada")]
+        public bool checkEntryDirection = true;
+        private bool validEntryMade = false;
 
-        if (CircuitManager.Instance.IsNextObstacle(obstacleNumber))
+        /// <summary>
+        /// Retorna el multiplicador de dificultad para este obstáculo.
+        /// La base devuelve obstacleDifficultyMultiplier, pero cada subclase puede sobrescribirlo.
+        /// </summary>
+        protected virtual float GetObstacleDifficultyMultiplier() => obstacleDifficultyMultiplier;
+
+        protected abstract void OnDogEnter(DogController dog);
+        protected abstract bool ValidateExecution();
+
+        public void OnValidEntryDetected()
         {
-            if (checkEntryDirection && !validEntryMade)
+            validEntryMade = true;
+        }
+
+        private void OnTriggerEnter2D(Collider2D other)
+        {
+            if (isCompleted) return;
+
+            // DETECCIÓN DEL GUÍA: Si el guía toca cualquier parte del obstáculo, eliminación
+            if (other.CompareTag("Player") || other.GetComponent<GuideController>() != null)
             {
-                ScoreManager.Instance.EliminateForWrongOrder();
+                ScoreManager.Instance.EliminateForWrongOrder(); // O una función específica EliminateForTouchingObstacle()
                 AudioManager.Instance?.PlayFault();
-                Debug.Log($"Obstáculo {obstacleNumber} — entrada incorrecta. ELIMINADO.");
+                Debug.Log($"Guía tocó el obstáculo {obstacleNumber}. ELIMINADO.");
                 return;
             }
 
-            // Aleatoriedad del perro — error según inteligencia
-            if (dog.MakesError())
+            var dog = other.GetComponent<DogController>();
+            if (dog == null) return;
+
+            if (CircuitManager.Instance.IsNextObstacle(obstacleNumber))
             {
-                ScoreManager.Instance.AddFault(5);
-                AudioManager.Instance?.PlayFault();
-                Debug.Log($"Obstáculo {obstacleNumber} — error del perro. +5 faltas.");
+                if (checkEntryDirection && !validEntryMade)
+                {
+                    ScoreManager.Instance.EliminateForWrongOrder();
+                    AudioManager.Instance?.PlayFault();
+                    Debug.Log($"Obstáculo {obstacleNumber} — entrada incorrecta. ELIMINADO.");
+                    return;
+                }
+
+                // Aleatoriedad del perro — error según inteligencia y dificultad del obstáculo
+                float difficultyMult = GetObstacleDifficultyMultiplier();
+                if (dog.MakesError(difficultyMult))
+                {
+                    ScoreManager.Instance.AddFault(5);
+                    AudioManager.Instance?.PlayFault();
+                    Debug.Log($"Obstáculo {obstacleNumber} — error del perro. +5 faltas.");
+                    // Si el obstáculo es un salto, hacer caer la barra
+                    var jumpObstacle = this as JumpObstacle;
+                    jumpObstacle?.KnockBar(true);
+                }
+
+                if (obstacleNumber == 1)
+                    ScoreManager.Instance.OnCircuitStarted();
+
+                OnDogEnter(dog);
             }
-
-            if (obstacleNumber == 1)
-                ScoreManager.Instance.OnCircuitStarted();
-
-            OnDogEnter(dog);
+            else
+            {
+                ScoreManager.Instance.EliminateForWrongOrder();
+                AudioManager.Instance?.PlayFault();
+                Debug.Log($"Obstáculo {obstacleNumber} fuera de orden — ELIMINADO.");
+            }
         }
-        else
+
+        private void OnTriggerExit2D(Collider2D other)
         {
-            ScoreManager.Instance.EliminateForWrongOrder();
-            AudioManager.Instance?.PlayFault();
-            Debug.Log($"Obstáculo {obstacleNumber} fuera de orden — ELIMINADO.");
+            if (other.GetComponent<DogController>() != null && !isCompleted)
+                validEntryMade = false;
+        }
+
+        protected void CompleteObstacle()
+        {
+            isCompleted = true;
+            validEntryMade = false;
+            AudioManager.Instance?.PlayObstacleCompleted();
+            UIManager.Instance?.UpdateObstacleDisplay(
+                obstacleNumber + 1,
+                CircuitManager.Instance.TotalObstacles
+            );
+            CircuitManager.Instance.OnObstacleCompleted(obstacleNumber);
         }
     }
-
-    private void OnTriggerExit2D(Collider2D other)
-    {
-        if (other.GetComponent<DogController>() != null && !isCompleted)
-            validEntryMade = false;
-    }
-
-    protected void CompleteObstacle()
-    {
-        isCompleted = true;
-        validEntryMade = false;
-        AudioManager.Instance?.PlayObstacleCompleted();
-        UIManager.Instance?.UpdateObstacleDisplay(
-            obstacleNumber + 1,
-            CircuitManager.Instance.TotalObstacles
-        );
-        CircuitManager.Instance.OnObstacleCompleted(obstacleNumber);
-    }
-}
